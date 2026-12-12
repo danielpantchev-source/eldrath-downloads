@@ -16,3 +16,9 @@ The files are attached to the latest release on this page.
 - Windows: Windows 10 or later, 64-bit, a graphics card with Vulkan support.
 
 This repository holds the builds only. The game's source is not published.
+
+## License
+
+Eldrath is copyright (c) 2026 Distinct Presence. It is free for personal, non-commercial use; please don't re-upload, sell or redistribute it. Terms: https://distinctpresence.com/arcade/legal.html
+
+It is built with the Godot Engine (MIT License, copyright (c) 2014-present Godot Engine contributors, (c) 2007-2014 Juan Linietsky, Ariel Manzur) and uses CC0 (public domain) assets from Quaternius, Poly Haven, Kenney, OpenGameArt and Freesound. Each zip includes THIRD_PARTY_NOTICES.txt with the full list and every license text.
